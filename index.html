@@ -1,0 +1,538 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn web development with SkillStart.">
+    <title>SkillStart | Learn. Build. Grow.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="container header-row">
+            <a class="brand" href="#home">&lt;/&gt; SkillStart</a>
+
+            <nav aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#courses">Courses</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a class="button nav-button" href="#courses">Get Started</a>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-layout">
+                <div class="hero-content">
+                    <span class="hero-badge">Learn. Build. Grow.</span>
+                    <h1>Build your first <em>website.</em></h1>
+
+                    <p>Learn HTML, CSS and JavaScript through beginner-friendly lessons and practical projects.</p>
+
+                    <div class="hero-buttons">
+                        <a class="button" href="#courses">Explore Courses</a>
+                        <a class="button secondary-button" href="#pricing">View Plans</a>
+                    </div>
+
+                    <div class="hero-features">
+                        <span>✓ Beginner Friendly</span>
+                        <span>✓ Self-paced Learning</span>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="Images/hero.jpg" alt="Programming workspace" width="900" height="600">
+                </div>
+            </div>
+        </section>
+
+        <!-- Highlights -->
+        <section class="highlights" aria-label="Platform highlights">
+            <div class="container highlights-grid">
+                <div class="highlight">
+                    <h2>3</h2>
+                    <p>Courses</p>
+                </div>
+
+                <div class="highlight">
+                    <h2>24</h2>
+                    <p>Lessons</p>
+                </div>
+
+                <div class="highlight">
+                    <h2>18</h2>
+                    <p>Learning Hours</p>
+                </div>
+
+                <div class="highlight">
+                    <h2>3</h2>
+                    <p>Practical Projects</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="container section" id="categories">
+            <div class="section-heading">
+                <h2>Popular Categories</h2>
+                <p>Choose a skill and start learning.</p>
+            </div>
+
+            <div class="category-grid">
+                <a class="category-card" href="#html-course">
+                    <span class="category-icon">&lt;/&gt;</span>
+                    <h3>HTML</h3>
+                    <p>Website Structure</p>
+                </a>
+
+                <a class="category-card" href="#css-course">
+                    <span class="category-icon">{ }</span>
+                    <h3>CSS</h3>
+                    <p>Design and Styling</p>
+                </a>
+
+                <a class="category-card" href="#js-course">
+                    <span class="category-icon">JS</span>
+                    <h3>JavaScript</h3>
+                    <p>Website Interactivity</p>
+                </a>
+
+                <a class="category-card" href="#courses">
+                    <span class="category-icon">💻</span>
+                    <h3>Web Development</h3>
+                    <p>Complete Learning Path</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- Courses -->
+        <section class="container section" id="courses">
+            <div class="section-heading">
+                <h2>Featured Courses</h2>
+                <p>Build your skills one course at a time.</p>
+            </div>
+
+            <div class="course-filter">
+
+                <input type="radio" name="course-filter" id="filter-all" checked>
+                <label for="filter-all">All Courses</label>
+
+                <input type="radio" name="course-filter" id="filter-html">
+                <label for="filter-html">HTML</label>
+
+                <input type="radio" name="course-filter" id="filter-css">
+                <label for="filter-css">CSS</label>
+
+                <input type="radio" name="course-filter" id="filter-js">
+                <label for="filter-js">JavaScript</label>
+
+                <div class="course-grid">
+
+                    <!-- HTML Course -->
+                    <article class="card course-card html-course" id="html-course">
+                        <img class="course-image" src="Images/html-section.jpg"
+                            alt="Computer displaying programming code" loading="lazy">
+
+                        <div class="course-content">
+                            <div class="course-tags">
+                                <span class="course-icon">HTML</span>
+                                <span class="level">Beginner</span>
+                            </div>
+
+                            <h3>HTML Basics</h3>
+                            <p>Learn to structure websites using HTML elements, images, tables and forms.</p>
+
+                            <div class="course-meta">
+                                <span>4 Hours</span>
+                                <span>6 Lessons</span>
+                            </div>
+
+                            <details>
+                                <summary>View Syllabus</summary>
+                                <ol>
+                                    <li>Introduction to HTML</li>
+                                    <li>Headings and paragraphs</li>
+                                    <li>Images and links</li>
+                                    <li>Lists and tables</li>
+                                    <li>Forms and semantic HTML</li>
+                                    <li>Personal homepage project</li>
+                                </ol>
+                            </details>
+
+                            <div class="course-bottom">
+                                <span class="course-price">Free</span>
+                                <a class="button" href="#contact">Get Started</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CSS Course -->
+                    <article class="card course-card css-course" id="css-course">
+                        <img class="course-image" src="Images/css.jpg"
+                            alt="Web development workspace" loading="lazy">
+
+                        <div class="course-content">
+                            <div class="course-tags">
+                                <span class="course-icon">CSS</span>
+                                <span class="level">Beginner</span>
+                            </div>
+
+                            <h3>CSS Fundamentals</h3>
+                            <p>Design attractive websites using colors, fonts and responsive layouts.</p>
+
+                            <div class="course-meta">
+                                <span>6 Hours</span>
+                                <span>8 Lessons</span>
+                            </div>
+
+                            <details>
+                                <summary>View Syllabus</summary>
+                                <ol>
+                                    <li>Introduction to CSS</li>
+                                    <li>Selectors and properties</li>
+                                    <li>Colors and fonts</li>
+                                    <li>Box model</li>
+                                    <li>Flexbox</li>
+                                    <li>CSS Grid</li>
+                                    <li>Media queries</li>
+                                    <li>Responsive portfolio project</li>
+                                </ol>
+                            </details>
+
+                            <div class="course-bottom">
+                                <span class="course-price">Project Track</span>
+                                <a class="button" href="#contact">Get Started</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- JavaScript Course -->
+                    <article class="card course-card js-course" id="js-course">
+                        <img class="course-image" src="Images/js.jpg"
+                            alt="Laptop displaying programming code" loading="lazy">
+
+                        <div class="course-content">
+                            <div class="course-tags">
+                                <span class="course-icon">JS</span>
+                                <span class="level">Beginner</span>
+                            </div>
+
+                            <h3>JavaScript Fundamentals</h3>
+                            <p>Learn programming concepts and create interactive websites.</p>
+
+                            <div class="course-meta">
+                                <span>8 Hours</span>
+                                <span>10 Lessons</span>
+                            </div>
+
+                            <details>
+                                <summary>View Syllabus</summary>
+                                <ol>
+                                    <li>Introduction to JavaScript</li>
+                                    <li>Variables and data types</li>
+                                    <li>Operators</li>
+                                    <li>Conditions</li>
+                                    <li>Loops</li>
+                                    <li>Arrays</li>
+                                    <li>Functions</li>
+                                    <li>DOM manipulation</li>
+                                    <li>Event handling</li>
+                                    <li>Quiz project</li>
+                                </ol>
+                            </details>
+
+                            <div class="course-bottom">
+                                <span class="course-price">Project Track</span>
+                                <a class="button" href="#contact">Get Started</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits -->
+        <section class="benefits-section">
+            <div class="container section">
+                <div class="section-heading">
+                    <h2>Why Choose SkillStart?</h2>
+                    <p>A simple way to start your coding journey.</p>
+                </div>
+
+                <div class="benefits-grid">
+                    <article class="benefit-card">
+                        <span class="benefit-icon">💻</span>
+                        <h3>Practical Projects</h3>
+                        <p>Learn by building websites.</p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <span class="benefit-icon">🎯</span>
+                        <h3>Beginner Friendly</h3>
+                        <p>No previous experience required.</p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <span class="benefit-icon">🕒</span>
+                        <h3>Self-paced</h3>
+                        <p>Learn at your own speed.</p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <span class="benefit-icon">📚</span>
+                        <h3>Simple Lessons</h3>
+                        <p>Understand concepts step by step.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Student Reviews -->
+        <section class="review-section" id="reviews">
+            <div class="container section">
+                <div class="section-heading">
+                    <h2>Student Reviews</h2>
+                    <p>Sample learner experiences.</p>
+                </div>
+
+                <div class="review-grid">
+                    <figure class="review-card">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <blockquote>
+                            "The HTML course helped me build my first website."
+                        </blockquote>
+                        <figcaption>
+                            <span class="avatar">A</span>
+                            <strong>Aarav</strong>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="review-card">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <blockquote>
+                            "I finally understood Flexbox and responsive design."
+                        </blockquote>
+                        <figcaption>
+                            <span class="avatar">R</span>
+                            <strong>Riya</strong>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="review-card">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <blockquote>
+                            "Building a JavaScript quiz was my favourite project."
+                        </blockquote>
+                        <figcaption>
+                            <span class="avatar">K</span>
+                            <strong>Karan</strong>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="container section" id="pricing">
+            <div class="section-heading">
+                <h2>Choose Your Learning Plan</h2>
+                <p>Start free or explore the complete learning path.</p>
+            </div>
+
+            <div class="pair-grid pricing-grid">
+                <article class="card pricing-card">
+                    <h3>Starter</h3>
+                    <p>For absolute beginners.</p>
+                    <p class="price">Free</p>
+
+                    <ul class="plan-features">
+                        <li>HTML Basics course</li>
+                        <li>Practice exercises</li>
+                        <li>Personal homepage project</li>
+                    </ul>
+
+                    <a class="button secondary-button" href="#contact">Choose Starter</a>
+                </article>
+
+                <article class="card pricing-card featured">
+                    <span class="popular-badge">RECOMMENDED</span>
+                    <h3>Project Track</h3>
+                    <p>Complete web development learning path.</p>
+                    <p class="price">₹499 <small>/month</small></p>
+
+                    <ul class="plan-features">
+                        <li>Access to all three courses</li>
+                        <li>Responsive portfolio project</li>
+                        <li>JavaScript quiz project</li>
+                        <li>Additional exercises</li>
+                    </ul>
+
+                    <a class="button" href="#contact">Choose Project Track</a>
+                </article>
+            </div>
+
+            <p class="demo-note">Pricing is for educational demonstration only.</p>
+        </section>
+
+        <!-- FAQs -->
+        <section class="faq-section" id="faq">
+            <div class="container section">
+                <div class="section-heading">
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Do I need coding experience?</summary>
+                        <p>No. All courses are designed for beginners.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Which course should I start with?</summary>
+                        <p>Start with HTML, followed by CSS and JavaScript.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>What software do I need?</summary>
+                        <p>A browser and a text editor such as VS Code.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Is SkillStart a real learning platform?</summary>
+                        <p>No. It is a static educational capstone project demonstrating an online learning interface.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="container section contact-layout" id="contact">
+            <div class="contact-content">
+                <h2>Contact Us</h2>
+                <p>Have questions about our courses? Fill out the inquiry form.</p>
+
+                <aside class="contact-tip">
+                    <h3>New to Coding?</h3>
+                    <p>Start with HTML Basics before moving to CSS and JavaScript.</p>
+                </aside>
+            </div>
+
+            <form action="mailto:your-project-email@example.com"
+                method="post" enctype="text/plain">
+
+                <h3>Course Inquiry</h3>
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="Name"
+                    placeholder="Enter your name" autocomplete="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="Email"
+                    placeholder="student@example.com" autocomplete="email" required>
+
+                <label for="course">Select Course</label>
+                <select id="course" name="Course" required>
+                    <option value="" disabled selected>Choose a course</option>
+                    <option>HTML Basics</option>
+                    <option>CSS Fundamentals</option>
+                    <option>JavaScript Fundamentals</option>
+                    <option>All Courses</option>
+                </select>
+
+                <label for="plan">Learning Plan</label>
+                <select id="plan" name="Plan" required>
+                    <option value="" disabled selected>Choose a plan</option>
+                    <option>Starter</option>
+                    <option>Project Track</option>
+                </select>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="Message" rows="4"
+                    placeholder="Enter your message" required></textarea>
+
+                <button class="button" type="submit">Open Email Draft</button>
+                <small>Opens your email app. No message is sent automatically.</small>
+            </form>
+        </section>
+
+        <!-- Final Banner -->
+        <section class="final-cta">
+            <h2>Ready to Start Learning?</h2>
+            <p>Take your first step towards web development.</p>
+            <a class="button" href="#courses">Explore Courses</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a class="brand" href="#home">SkillStart</a>
+                <p>Making web development simple and beginner friendly.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Courses</h3>
+                <ul>
+                    <li><a href="#html-course">HTML</a></li>
+                    <li><a href="#css-course">CSS</a></li>
+                    <li><a href="#js-course">JavaScript</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#faq">FAQs</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li>
+                        <a href="https://github.com/notbigu">
+                            <svg width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor"
+                                stroke-width="2" aria-hidden="true">
+                                <circle cx="6" cy="5" r="2"/>
+                                <circle cx="18" cy="6" r="2"/>
+                                <circle cx="6" cy="19" r="2"/>
+                                <path d="M6 7v10m0-3c7 0 12-1 12-6"/>
+                            </svg>
+                            GitHub
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 SkillStart | Ujjwal Thakur</p>
+            <p>Web Development Capstone</p>
+            <a href="#home">Back to Top ↑</a>
+        </div>
+    </footer>
+
+</body>
+</html>
+l̥ō
